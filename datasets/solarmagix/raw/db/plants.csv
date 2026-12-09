@@ -1,0 +1,6 @@
+plant,capacity_kw,inverter_capacity_kw,inverters,weather
+plant_01,1300.0,100.0,13,True
+plant_02,990.0,110.0,9,True
+plant_03,6300.0,350.0,18,True
+plant_04,100.0,100.0,1,True
+plant_05,990.0,110.0,9,True
